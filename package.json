@@ -1,0 +1,21 @@
+{
+  "name": "wechat-pay-helper-core",
+  "version": "1.0.0",
+  "description": "A core utility library for WeChat Pay",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "wechat",
+    "pay",
+    "weixin",
+    "payment"
+  ],
+  "author": "ひかり",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.0.0",
+    "xml-js": "^1.6.11"
+  }
+}
