@@ -5,8 +5,8 @@ const WechatPayHelper = require('./lib/WechatPayHelper.js');
 /**
  * WechatPayHelper クラスをエクスポートします。
  * * 使用例:
- * const WechatPayHelper = require('wechat-pay-helper-core');
- * const helper = new WechatPayHelper();
+ * const MERCHANT_PAY_KEY = 'YOUR_MERCHANT_PAY_KEY_FROM_CONFIG';
+ * const helper = new WechatPayHelper(MERCHANT_PAY_KEY);
  * * @module wechat-pay-helper-core
  */
 module.exports = WechatPayHelper;
